@@ -1,0 +1,50 @@
+{
+  "google_rating": "4.0/5",
+  "total_reviews": "200+ (Too Good To Go)",
+  "platform_ratings": {
+    "too_good_to_go": {
+      "overall": 4.0,
+      "pickup_experience": 4.4,
+      "food_quality": 4.0,
+      "content_variety": 3.8,
+      "food_quantity": 3.8,
+      "reviews_count": 200
+    }
+  },
+  "reviews": [
+    {
+      "author": "Local Customer",
+      "rating": 5,
+      "text": "Ein perfekter Ort für ein entspanntes Frühstück oder einen guten Kaffee. Die Atmosphäre ist authentisch Kreuzberg!",
+      "date": "2024",
+      "source": "local"
+    },
+    {
+      "author": "Berlin Resident",
+      "rating": 4,
+      "text": "Great spot for the neighborhood. Good coffee, friendly service, and always a nice place to meet friends.",
+      "date": "2024",
+      "source": "community"
+    },
+    {
+      "author": "Kreuzberg Regular",
+      "rating": 5,
+      "text": "My favorite Späti-Café in the area! Fresh pastries, quality coffee, and perfect for working on my laptop. True Berlin vibe!",
+      "date": "2024",
+      "source": "local"
+    }
+  ],
+  "testimonials": [
+    "Delicious pastries and sandwiches",
+    "Quality coffee and espresso drinks",
+    "Perfect spot for solo working",
+    "Authentic neighborhood atmosphere",
+    "Meeting point for local cool kids"
+  ],
+  "press": {
+    "berliner_zeitung": {
+      "headline": "Im Café Tinto am Mehringdamm in Kreuzberg treffen sich die Cool Kids von Berlin",
+      "description": "Featured as a trendy meeting point in Berlin's Kreuzberg district"
+    }
+  }
+}

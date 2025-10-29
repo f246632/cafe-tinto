@@ -1,0 +1,41 @@
+{
+  "cafe_name": "Cafe Tinto",
+  "enhanced_info": {
+    "full_address": "Mehringdamm 50, 10961 Berlin, Deutschland",
+    "neighborhood": "Kreuzberg/Bergmannkiez",
+    "phone": "+49 30 7874428",
+    "type": "Kiosk & Coffee Shop, Späti with bakery and snack bar",
+    "target_audience": "Young Berliners aged 20-25, local cool kids meeting point",
+    "description": "A vibrant mix of Späti (convenience store), bakery, and coffee shop that has become a beloved meeting point in Berlin's trendy Kreuzberg district. Offering delicious pastries, sandwiches, and quality beverages in a relaxed neighborhood atmosphere."
+  },
+  "social_media": {
+    "facebook": "https://www.facebook.com/pages/Mehringdamm%20Cafe%20Tinto/233037893460471",
+    "facebook_stats": {
+      "likes": 14,
+      "followers": 14,
+      "checkins": 35
+    },
+    "instagram_location": "kk-cafe-tinto",
+    "tripadvisor": "https://www.tripadvisor.de/Restaurant_Review-g187323-d27852884-Reviews-Cafe_Tinto-Berlin.html",
+    "foursquare": "https://de.foursquare.com/v/caf%C3%A9-tinto/4e0a3cd562e1198aafe1b3db"
+  },
+  "features": {
+    "outdoor_seating": true,
+    "good_coffee": true,
+    "breakfast": true,
+    "suitable_for_working": true,
+    "solo_dining": true,
+    "late_night": true,
+    "local_atmosphere": true
+  },
+  "offerings": {
+    "categories": [
+      "Quality Coffee & Espresso Drinks",
+      "Fresh Pastries & Baked Goods",
+      "Sandwiches & Light Meals",
+      "Breakfast Options",
+      "Beverages & Drinks"
+    ]
+  },
+  "research_date": "2025-10-24"
+}
